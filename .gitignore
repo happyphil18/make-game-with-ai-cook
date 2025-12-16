@@ -1,0 +1,33 @@
+# Godot (generated/cache)
+**/.godot/
+**/.import/
+
+# Export/build output (project-specific)
+**/export/
+**/.export/
+**/build/
+
+# C# / Mono (if used)
+**/.mono/
+**/bin/
+**/obj/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# IDEs
+.vscode/
+.idea/
+.vs/
+*.iml
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Logs/temp
+*.log
+*.tmp
